@@ -1,8 +1,8 @@
 # RelicPulse HUD V2.0 — Warframe Companion Utility
 
-[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/relicpulse-hud)
 
-> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/relicpulse-hud](https://yjynkiaw.itch.io/relicpulse-hud)  
 > Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
 
 ![RelicPulse HUD Banner](./banner.png)
@@ -19,7 +19,7 @@
 
 Get the standalone portable Windows `.exe` (9.46 MB, no installer, no subscription, no Overwolf) directly from the official itch.io store page at the **Free / Name Your Own Price on itch.io
 
-**👉 [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)**
+**👉 [https://yjynkiaw.itch.io/relicpulse-hud](https://yjynkiaw.itch.io/relicpulse-hud)**
 
 *(Note: This GitHub repository is the official English documentation & showcase hub. Official V2.0 builds and devlogs are distributed exclusively on itch.io.)*
 
@@ -74,5 +74,5 @@ Uses only local `EE.log` tailing, passive single-frame Windows OCR, and public `
 
 All official V2.0 releases, changelogs, and devlogs are published exclusively on itch.io:
 
-- **Store Page & V2.0 Download (Free / Name Your Own Price on itch.io)**: [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)
+- **Store Page & V2.0 Download (Free / Name Your Own Price on itch.io)**: [https://yjynkiaw.itch.io/relicpulse-hud](https://yjynkiaw.itch.io/relicpulse-hud)
 - **Bug Reports / Feature Requests**: Open an issue in this repository.
