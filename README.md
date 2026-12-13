@@ -1,21 +1,25 @@
 # RelicPulse HUD V2.0 — Warframe Companion Utility
 
+[![Browse & Download Free (Name Your Own Price) on itch.io](https://img.shields.io/badge/Download_on_itch.io-Free_%2F_Name_Your_Own_Price-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://yjynkiaw.itch.io/)
+
+> **Official Download (Free / Name Your Own Price on itch.io):** [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)  
+> Portable Windows build is hosted exclusively on **itch.io** ($0 or optional donation to support development). No GitHub binary attachments.
+
 ![RelicPulse HUD Banner](./banner.png)
 
 > **V2.0 Zero-Overwolf Warframe HUD: EE.log fissure sensing, Windows native OCR 15s relic valuation, mastery/collection gap tracker & 3 req/s rate limiter.**
 
-[![Get V2.0 on itch.io](https://img.shields.io/badge/Get%20V2.0%20on%20itch.io-%241.99%20Launch%20Price-fa5c5c?style=for-the-badge&logo=itch.io&logoColor=white)](https://yjynkiaw.itch.io/relicpulse-hud)
 ![Version 2.0](https://img.shields.io/badge/Release-V2.0%20Hardcore-7c3aed?style=for-the-badge)
 ![Windows 10/11](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078d4?style=for-the-badge)
 ![Zero Memory Read](https://img.shields.io/badge/Architecture-Zero%20Memory%20%7C%20Zero%20Hooks-2ea44f?style=for-the-badge)
 
 ---
 
-## Official V2.0 Download — $1.99 Launch Special (One-Time License)
+## Official V2.0 Download — Free / Name Your Own Price on itch.io)
 
-Get the standalone portable Windows `.exe` (9.46 MB, no installer, no subscription, no Overwolf) directly from the official itch.io store page at the **$1.99 launch price**:
+Get the standalone portable Windows `.exe` (9.46 MB, no installer, no subscription, no Overwolf) directly from the official itch.io store page at the **Free / Name Your Own Price on itch.io
 
-**👉 [https://yjynkiaw.itch.io/relicpulse-hud](https://yjynkiaw.itch.io/relicpulse-hud)**
+**👉 [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)**
 
 *(Note: This GitHub repository is the official English documentation & showcase hub. Official V2.0 builds and devlogs are distributed exclusively on itch.io.)*
 
@@ -70,5 +74,5 @@ Uses only local `EE.log` tailing, passive single-frame Windows OCR, and public `
 
 All official V2.0 releases, changelogs, and devlogs are published exclusively on itch.io:
 
-- **Store Page & V2.0 Download ($1.99)**: [https://yjynkiaw.itch.io/relicpulse-hud](https://yjynkiaw.itch.io/relicpulse-hud)
+- **Store Page & V2.0 Download (Free / Name Your Own Price on itch.io)**: [https://yjynkiaw.itch.io/](https://yjynkiaw.itch.io/)
 - **Bug Reports / Feature Requests**: Open an issue in this repository.
